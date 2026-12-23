@@ -163,10 +163,11 @@ main, footer { position: relative; z-index: 1; }
 .portrait img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
 .fl { position: absolute; padding: 0.45rem 0.95rem; border-radius: 999px; font: 700 0.9375rem var(--font-body); color: var(--on); background: var(--c); border: 2px solid var(--on); box-shadow: 3px 3px 0 var(--edge); animation: float var(--t, 6s) ease-in-out var(--dl, 0s) infinite alternate; }
 .fl1 { top: -1rem; left: -1.8rem; --c: var(--blue); --t: 5s; }
-.fl2 { top: 34%; right: -2rem; --c: var(--yellow); --t: 6.5s; --dl: -2s; }
+.fl2 { top: 64%; right: -2.2rem; --c: var(--yellow); --t: 6.5s; --dl: -2s; }
 .fl3 { bottom: 14%; left: -2.2rem; --c: var(--mint); --t: 5.5s; --dl: -1s; }
 .fl4 { bottom: -1.2rem; right: 1rem; --c: var(--violet); --t: 7s; --dl: -3s; }
 .fl5 { top: -1.4rem; right: 2.5rem; --c: var(--pink); --t: 6s; --dl: -4s; }
+.fl6 { top: 42%; left: -2.4rem; --c: var(--blue); --t: 6.2s; --dl: -2.5s; }
 @keyframes float { from { transform: translateY(0) rotate(-3deg); } to { transform: translateY(-14px) rotate(3deg); } }
 
 /* Facts */
@@ -315,6 +316,7 @@ footer { padding-block: 2rem 3rem; color: var(--muted); display: flex; flex-wrap
   .fl1 { left: -0.4rem; }
   .fl2 { right: -0.5rem; }
   .fl3 { left: -0.5rem; }
+  .fl6 { left: -0.5rem; }
   .actions .btn { flex: 1 1 auto; justify-content: center; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -374,6 +376,7 @@ footer { padding-block: 2rem 3rem; color: var(--muted); display: flex; flex-wrap
         <span class="fl fl3" aria-hidden="true">MERN</span>
         <span class="fl fl4" aria-hidden="true">IEEE paper</span>
         <span class="fl fl5" aria-hidden="true">Pandas</span>
+        <span class="fl fl6" aria-hidden="true">MySQL</span>
       </div>
     </section>
   </div>
@@ -395,7 +398,7 @@ footer { padding-block: 2rem 3rem; color: var(--muted); display: flex; flex-wrap
   </div>
 
   <section class="wrap stats rv" aria-label="Numbers">
-    <div class="stat" style="--c: var(--yellow);"><!-- Naya project add karo to ye 5 dono jagah (data-to aur andar wala number) badlo --><span class="n" data-to="5">5</span><span class="lab">projects built</span></div>
+    <div class="stat" style="--c: var(--yellow);"><!-- Naya project add karo to ye 5 dono jagah (data-to aur andar wala number) badlo --><span class="n" data-to="6">5</span><span class="lab">projects built</span></div>
     <div class="stat" style="--c: var(--pink);"><span class="n" data-to="1">1</span><span class="lab">IEEE paper in progress, as co-author</span></div>
     <div class="stat" style="--c: var(--blue);"><span class="n" data-to="50" data-suffix="+">50+</span><span class="lab">users who gave feedback on the music app</span></div>
     <div class="stat" style="--c: var(--mint);"><span class="n" data-to="200" data-suffix="+">200+</span><span class="lab">people briefed in SIUT health campaigns</span></div>
@@ -507,8 +510,10 @@ footer { padding-block: 2rem 3rem; color: var(--muted); display: flex; flex-wrap
     <article class="research rv">
       <div>
         <div class="card-top"><span class="tag">Co-author</span><span class="yr">2026</span></div>
-        <h3>AI Haptic Material Generator (AHMG)</h3>
-        <p>A conceptual paper in IEEE format, with a technical presentation, on a four-layer framework for tactile sensing and actuation. The framework combines Meta DIGIT, GelSight, force-sensitive resistor and thermal sensors with CNNs, Haptic-GAN and vision-language models.</p>
+       <h3>AI Haptic Material Generator (AHMG)</h3>
+        <p><strong>Can AI Learn the Human Perception of Texture, Pressure, Temperature and Material and Reproduce it through Haptic Interface</strong> — a conceptual IEEE-format paper co-authored with Talha Salman and Muhammad Samad Ansari (University of Karachi).</p>
+        <p>It proposes a four-layer wearable VR framework combining DIGIT, FSR and thermal sensors with a lightweight ResNet-18 classifier (trained on 335K LMT-108 samples), Haptic-GAN and a vision-language model. A two-level material library (Base Signature + Live Modifier) drives LRA, Peltier and pneumatic actuators, validated against 15 existing systems and four edge cases (warm tea, polished wood, heated glass and cold metal).</p>
+        <a class="ulink" href="AHMG_Research_Paper.pdf" target="_blank" rel="noopener">Read the paper (PDF)</a>
       </div>
       <div class="rig" role="img" aria-label="Sensors (Meta DIGIT, GelSight, FSR, thermal sensors) combined with models (CNNs, Haptic-GAN, vision-language models)">
         <div class="rig-group"><h4>Sensors</h4><ul><li>Meta DIGIT</li><li>GelSight</li><li>FSR</li><li>Thermal sensors</li></ul></div>
